@@ -1,8 +1,8 @@
 terraform {
   backend "s3" {
-    bucket       = "hayats-labs-terraform-state"
+    bucket       = "gatus-app"
     key          = "gatus/dev/terraform.tfstate"
-    region       = "eu-west-2"
+    region       = "us-east-1"
     encrypt      = true
     use_lockfile = true
   }

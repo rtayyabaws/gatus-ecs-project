@@ -8,7 +8,7 @@ endpoints:
 
   - name: App Health
     group: application
-    url: "https://tm.hayats-labs.com"
+    url: "https://tm.rehangatus.click"
     interval: 30s
     conditions:
       - "[CONNECTED] == true"
@@ -17,20 +17,20 @@ endpoints:
 
   - name: TLS Certificate
     group: security
-    url: "https://tm.hayats-labs.com"
+    url: "https://tm.rehangatus.click"
     interval: 300s
     conditions:
       - "[CERTIFICATE_EXPIRATION] > 720h"
 
   - name: Domain Expiration
     group: security
-    url: "https://hayats-labs.com"
+    url: "https://rehangatus.click"
     interval: 300s
     conditions:
       - "[DOMAIN_EXPIRATION] > 720h"
 
   - name: HTTP to HTTPS Redirect
-    url: "http://tm.hayats-labs.com"
+    url: "http://tm.rehangatus.click"
     client:
      ignore-redirect: true
     conditions:

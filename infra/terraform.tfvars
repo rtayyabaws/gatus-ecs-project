@@ -1,4 +1,4 @@
-aws_region   = "eu-west-2"
+aws_region   = "us-east-1"
 project_name = "gatus"
 environment  = "dev"
 vpc_cidr     = "10.0.0.0/22"
@@ -6,28 +6,28 @@ vpc_cidr     = "10.0.0.0/22"
 public_subnets = {
   public_1 = {
     cidr = "10.0.0.0/24"
-    az   = "eu-west-2a"
+    az   = "us-east-1a"
   }
   public_2 = {
     cidr = "10.0.1.0/24"
-    az   = "eu-west-2b"
+    az   = "us-east-1b"
   }
 }
 
 private_subnets = {
   private_1 = {
     cidr = "10.0.2.0/24"
-    az   = "eu-west-2a"
+    az   = "us-east-1a"
   }
   private_2 = {
     cidr = "10.0.3.0/24"
-    az   = "eu-west-2b"
+    az   = "us-east-1b"
   }
 }
 
 ecs_ingress_ports = [8080]
 
-domain_name = "hayats-labs.com"
+domain_name = "rehangatus.click"
 
 
 container_port                 = 8080

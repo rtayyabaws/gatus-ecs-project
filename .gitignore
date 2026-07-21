@@ -24,3 +24,10 @@ infra/modules/**/.terraform
 aws/
 awscliv2.zip
 actionlint
+
+# Local Terraform variables and plans
+infra/terraform.tfvars
+tfplan
+*.tfplan
+*.tflock
+*.tfstate.*
